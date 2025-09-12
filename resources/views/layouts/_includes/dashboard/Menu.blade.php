@@ -37,6 +37,16 @@
 
 
                 <li class="nav-item">
+                    <a class="nav-link" href="{{ route('admin.inspections.list.index') }}">
+                        <i class="menu-icon typcn typcn-document-text"></i>
+                        <span class="menu-title">Auto Vistoria</span>
+                    </a>
+                </li>
+
+
+
+
+                <li class="nav-item">
                     <a class="nav-link" href="{{ route('admin.services.list.index') }}">
                         <i class="menu-icon typcn typcn-document-text"></i>
                         <span class="menu-title">Solicitação de Máquina</span>
