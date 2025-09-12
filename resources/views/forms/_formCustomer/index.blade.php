@@ -3,7 +3,7 @@
 
     <div class="col-md-5">
       <div class="form-group">
-          <label for="name">Nome do Cliente <small class="text-danger"></small></label>
+          <label for="name">Nome da Empresa<small class="text-danger"></small></label>
           <input type="text" name="name" id="name" value="{{ isset($customers->name) ? $customers->name: old('name') }}"
               class="form-control border rounded" placeholder="Nome do Cliente ou Empresa" required>
       </div>
@@ -19,7 +19,7 @@
   </div>
   <div class="col-md-3">
     <div class="form-group">
-      <label for="clienttype">Tipo de Cliente <small class="text-danger"></small></label>
+      <label for="clienttype">Tipo de Empresa<small class="text-danger"></small></label>
       <select type="text" name="clienttype" id="clienttype" class="form-control border rounded" required>
           @if (isset($customers->clienttype))
               <option value="{{ $customers->clienttype }}" class="text-primary h6 bg-primary text-white" selected>
@@ -57,24 +57,32 @@
     <div class="form-group">
         <label for="tel">Endereço <small class="text-danger"></small></label>
         <input type="text" name="address" id="address" value="{{ isset($customers->address) ? $customers->address: old('address') }}"
-            class="form-control border rounded" placeholder="Endereço do Cliente ou Empresa" required>
+            class="form-control border rounded" placeholder="Endereço da Empresa" required>
     </div>
   </div>
 
 
   <div class="col-md-4">
     <div class="form-group">
-        <label for="tel">Nome do Ponto Focal<small class="text-danger"></small></label>
+        <label for="tel">Representante da Empresa<small class="text-danger"></small></label>
         <input type="text" name="focalPointName" id="focalPointName" value="{{ isset($customers->focalPointName) ? $customers->focalPointName: old('focalPointName') }}"
-            class="form-control border rounded" placeholder="Nome do Ponto Focal" required>
+            class="form-control border rounded" placeholder="Representante da Empresa" required>
     </div>
   </div>
 
   <div class="col-md-4">
     <div class="form-group">
-        <label for="tel">Telefone do Ponto Focal<small class="text-danger"></small></label>
+        <label for="tel">Ramo de Actuaçao<small class="text-danger"></small></label>
         <input type="text" name="focalPointPhone" id="focalPointPhone" value="{{ isset($customers->focalPointPhone) ? $customers->focalPointPhone: old('focalPointPhone') }}"
-            class="form-control border rounded" placeholder="Telefone do Ponto Focal" required>
+            class="form-control border rounded" placeholder="Ramo de Actuaçao" required>
+    </div>
+  </div>
+
+   <div class="col-md-4">
+    <div class="form-group">
+        <label for="tel">Ourtas Actividades do Ramo<small class="text-danger"></small></label>
+        <input type="text" name="focalPointPhone" id="focalPointPhone" value="{{ isset($customers->focalPointPhone) ? $customers->focalPointPhone: old('focalPointPhone') }}"
+            class="form-control border rounded" placeholder="Ourtas Actividades do Ramo" required>
     </div>
   </div>
   </div>

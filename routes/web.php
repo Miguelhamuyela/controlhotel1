@@ -100,7 +100,16 @@ Route::middleware(['auth'])->group(function () {
         Route::put('admin/racks/update/{id}', ['as' => 'admin.hacks.update', 'uses' => 'Admin\HackController@update']);
         Route::get('admin/racks/edit/{id}', ['as' => 'admin.hacks.edit.index', 'uses' => 'Admin\HackController@edit']);
         /*------------------------------------------------------------*End hacks ---------------------------------------------------- */
-
+   /**-------------------------------------------------------inicio da rota de inspections ----------------------------------------------------------------------- */
+        Route::get('admin/inspections/index', ['as' => 'admin.inspections.create.index', 'uses' => 'Admin\InspectionController@create']);
+        Route::get('admin/inspections/list', ['as' => 'admin.inspections.list.index', 'uses' => 'Admin\InspectionController@index']);
+        Route::post('admin/inspections/store', ['as' => 'admin.inspections.store', 'uses' => 'Admin\InspectionController@store']);
+        Route::get('admin/inspections/show/{id}', ['as' => 'admin.inspections.show', 'uses' => 'Admin\InspectionController@show']);
+        Route::get('admin/inspections/edit/{id}', ['as' => 'admin.inspections.edit.index', 'uses' => 'Admin\InspectionController@edit']);
+        Route::get('admin/inspections/delete/{id}', ['as' => 'admin.inspections.delete', 'uses' => 'Admin\InspectionController@destroy']);
+        Route::put('admin/inspections/update/{id}', ['as' => 'admin.inspections.update', 'uses' => 'Admin\InspectionController@update']);
+        Route::get('admin/inspections/relatorios', ['as' => 'admin.inspections.report', 'uses' => 'Admin\InspectionController@printClient']);
+        /*------------------------------------------------------------*End inspections ---------------------------------------------------- */
         /**-------------------------------------------------------solicitação ----------------------------------------------------------------------- */
         Route::get('admin/solicitante/index', ['as' => 'admin.services.create.index', 'uses' => 'Admin\ServiceController@create']);
         Route::get('admin/solicitante/list', ['as' => 'admin.services.list.index', 'uses' => 'Admin\ServiceController@index']);

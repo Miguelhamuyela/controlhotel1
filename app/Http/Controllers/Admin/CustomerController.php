@@ -45,7 +45,7 @@ class CustomerController extends Controller
             'focalPointName' => 'required|string|max:255',
             'focalPointPhone' => 'required|string|max:50',
 
-
+            
         ]);
 
         $Customer = Customer::create($request->all());
